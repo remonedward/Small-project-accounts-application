@@ -22,7 +22,7 @@
 
 ### **تثبيت المتطلبات**
 1. قم بتثبيت Python من [python.org](https://www.python.org/downloads/).
-2. أنشئ ملف `requirements.txt` بالمحتوى التالي:
+2. أنشئ ملف `requirements.txt` بالمحتوى السابق توضيحه :
 3. شغل الأمر التالي لتثبيت المكتبات:
    ```bash
    pip install -r requirements.txt
@@ -59,7 +59,7 @@
    ```
 2. أعد تحويل التطبيق إلى `exe` مع تضمين `ox.ico`:
    ```bash
-   pyinstaller --onefile --noconsole --icon=ox.ico --name=fady_center --add-data "ox.ico;." main.py
+   pyinstaller --onefile --noconsole --icon=ox.ico --name=اسم التطبيق --add-data "ox.ico;." main.py
    ```
    (استبدل `;` بـ `:` إذا كنت تستخدم Linux/macOS).
 
@@ -67,7 +67,7 @@
 
 ## **ملاحظات للمستخدمين**
 - **تدريب المستخدمين**: اشرح للمستخدمين أن عليهم النقر على الاختصار فقط لتشغيل التطبيق. تجنب الوصول إلى المجلد الآمن.
-- **نسخ احتياطي**: احتفظ بنسخة احتياطية من `business.db` في مكان آمن (مثل محرك أقراص خارجي).
+- **نسخ احتياطي**: احتفظ بنسخة احتياطية من `data.db` في مكان آمن (مثل محرك أقراص خارجي).
 
 
 
